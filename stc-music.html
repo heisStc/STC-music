@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>STC music | Beats for Artists</title>
+<style>
+:root{--bg:#0d0b14;--surface:#171326;--text:#f4f1fb;--muted:#a9a1c2;--accent:#a855f7;--accent2:#22d3ee;--line:#2a2440;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#faf8ff;--surface:#fff;--text:#1a1426;--muted:#5d5473;--line:#e4def2}}
+:root[data-theme="light"]{--bg:#faf8ff;--surface:#fff;--text:#1a1426;--muted:#5d5473;--line:#e4def2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;max-width:1100px;margin:auto}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:1px}
+.logo span{color:var(--accent)}
+nav a.link{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}
+.hero{text-align:center;padding:70px 6% 80px;max-width:800px;margin:auto}
+.hero h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.1;margin:0 0 16px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:560px;margin:0 auto 28px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:600;text-decoration:none;margin:5px}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#7c3aed);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+section{max-width:1000px;margin:auto;padding:50px 6%}
+h2{font-size:1.8rem;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.75rem;color:var(--accent2);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.beat a{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
+.about{text-align:center;max-width:680px}
+.contact{text-align:center}
+.contact .card{max-width:480px;margin:auto}
+.contact p{margin:6px 0}
+.contact a{color:var(--accent);text-decoration:none}
+footer{text-align:center;color:var(--muted);padding:30px 6%;font-size:.85rem;border-top:1px solid var(--line);margin-top:30px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#25d366;color:#fff;border-radius:999px;padding:12px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">STC <span>music</span></div>
+  <div><a class="link" href="#beats">Beats</a><a class="link" href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <h1>Fresh beats for <em>artists who want to stand out</em></h1>
+  <p>Original Afrobeats instrumentals produced in FL Studio, with other genres on request. Listen, pick your sound, and take it home.</p>
+  <a class="btn primary" href="#beats">Browse Beats</a>
+  <a class="btn ghost" href="https://wa.me/2348134767379?text=Hi%20STC%20music%2C%20I%27m%20interested%20in%20your%20beats">Chat on WhatsApp</a>
+</header>
+
+<section id="beats">
+  <h2>Featured Beats</h2>
+  <p class="sub">Message me on WhatsApp to hear previews and get pricing.</p>
+  <div class="grid">
+    <div class="card beat"><span class="tag">Afrobeats</span><h3>Beat Title 01</h3><p>Smooth percussion, warm bass, built for vibes.</p><a href="https://wa.me/2348134767379?text=I%27m%20interested%20in%20Beat%2001">Get this beat →</a></div>
+    <div class="card beat"><span class="tag">Afrobeats</span><h3>Beat Title 02</h3><p>Bouncy log drums and catchy melodies made for the dancefloor.</p><a href="https://wa.me/2348134767379?text=I%27m%20interested%20in%20Beat%2002">Get this beat →</a></div>
+    <div class="card beat"><span class="tag">Afro-fusion</span><h3>Beat Title 03</h3><p>Soulful chords with a laid-back Afro groove.</p><a href="https://wa.me/2348134767379?text=I%27m%20interested%20in%20Beat%2003">Get this beat →</a></div>
+  </div>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <p class="sub">Simple from first listen to final file.</p>
+  <div class="grid">
+    <div class="card"><h3>1. Listen</h3><p>Ask for previews of any beat that fits your style.</p></div>
+    <div class="card"><h3>2. Choose</h3><p>Pick a lease or exclusive rights that suit your project.</p></div>
+    <div class="card"><h3>3. Receive</h3><p>Get your files fast and start recording.</p></div>
+  </div>
+</section>
+
+<section class="about">
+  <h2>About STC music</h2>
+  <p class="sub">I mainly produce Afrobeats in FL Studio for rappers, singers and creators looking for a fresh, original sound, and I’m expanding into other genres too. Custom beats are available on request.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let’s work together</h2>
+  <p class="sub">Reach out to buy a beat or request a custom one.</p>
+  <div class="card">
+    <p><strong>Phone / WhatsApp</strong><br><a href="https://wa.me/2348134767379">08134767379</a></p>
+    <p><strong>Email</strong><br><a href="mailto:solaifefour1@gmail.com">solaifefour1@gmail.com</a></p>
+    <p><strong>Instagram</strong><br><a href="https://instagram.com/heisstc">@heisstc</a></p>
+    <a class="btn primary" href="https://wa.me/2348134767379">Message on WhatsApp</a>
+  </div>
+</section>
+
+<footer>© 2026 STC music. All rights reserved.</footer>
+<a class="wa" href="https://wa.me/2348134767379">WhatsApp</a>
+</body>
+</html>
